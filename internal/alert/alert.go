@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/3bit/mnmap/internal/diff"
+	"github.com/nicholas-masini/mnmap/internal/diff"
 )
 
 // Payload is the JSON body sent to the webhook.

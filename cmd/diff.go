@@ -6,9 +6,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/3bit/mnmap/internal/diff"
-	"github.com/3bit/mnmap/internal/report"
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/diff"
+	"github.com/nicholas-masini/mnmap/internal/report"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 var diffCmd = &cobra.Command{

@@ -1,6 +1,6 @@
-# mnmap
+# mnmap (Masini's Nmap) ⚡
 
-A TCP port scanner + inventory + diff + alerts CLI tool. Inspired by nmap but focused on **storing scan results in SQLite** and **detecting changes between scans**.
+A fast TCP port scanner + inventory + diff + alerts CLI tool. Inspired by nmap but focused on **storing scan results in SQLite** and **detecting changes between scans**.
 
 ## Features
 
@@ -15,13 +15,13 @@ A TCP port scanner + inventory + diff + alerts CLI tool. Inspired by nmap but fo
 ## Install
 
 ```bash
-go install github.com/3bit/mnmap@latest
+go install github.com/nicholas-masini/mnmap@latest
 ```
 
 Or build from source:
 
 ```bash
-git clone https://github.com/3bit/mnmap.git
+git clone https://github.com/nicholas-masini/mnmap.git
 cd mnmap
 go build -o mnmap .
 ```

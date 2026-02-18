@@ -7,8 +7,8 @@ import (
 	"strings"
 	"text/tabwriter"
 
-	"github.com/3bit/mnmap/internal/diff"
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/diff"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 // ScanReport holds data for rendering a scan report.

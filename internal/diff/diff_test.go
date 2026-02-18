@@ -3,7 +3,7 @@ package diff
 import (
 	"testing"
 
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 func TestCompare_NoChanges(t *testing.T) {

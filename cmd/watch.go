@@ -8,9 +8,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/3bit/mnmap/internal/alert"
-	"github.com/3bit/mnmap/internal/report"
-	"github.com/3bit/mnmap/internal/scan"
+	"github.com/nicholas-masini/mnmap/internal/alert"
+	"github.com/nicholas-masini/mnmap/internal/report"
+	"github.com/nicholas-masini/mnmap/internal/scan"
 )
 
 var watchCmd = &cobra.Command{

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 const probeTimeout = 3 * time.Second

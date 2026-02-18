@@ -1,4 +1,4 @@
-module github.com/3bit/mnmap
+module github.com/nicholas-masini/mnmap
 
 go 1.25.0
 

@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 // ChangeType describes what changed.

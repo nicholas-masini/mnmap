@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/3bit/mnmap/internal/probe"
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/probe"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 // Config holds scan configuration.

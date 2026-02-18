@@ -12,8 +12,8 @@ import (
 	"github.com/google/uuid"
 	"github.com/spf13/cobra"
 
-	"github.com/3bit/mnmap/internal/scan"
-	"github.com/3bit/mnmap/internal/store"
+	"github.com/nicholas-masini/mnmap/internal/scan"
+	"github.com/nicholas-masini/mnmap/internal/store"
 )
 
 var scanCmd = &cobra.Command{

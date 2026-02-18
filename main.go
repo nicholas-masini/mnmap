@@ -1,6 +1,6 @@
 package main
 
-import "github.com/3bit/mnmap/cmd"
+import "github.com/nicholas-masini/mnmap/cmd"
 
 func main() {
 	cmd.Execute()
