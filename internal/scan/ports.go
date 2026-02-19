@@ -152,6 +152,14 @@ func init() {
 	Top1000Ports = all
 }
 
+func getAllPorts() []int {
+	allPorts := make([]int, 0, 65536)
+	for i := 1; i <= 65535; i++ {
+		allPorts = append(allPorts, i)
+	}
+	return allPorts
+}
+
 // ParsePorts parses a port specification string.
 // Supports: individual ports, ranges (e.g. "80-90"), comma-separated,
 // and presets "top100" / "top1000".
@@ -170,6 +178,11 @@ func ParsePorts(spec string) ([]int, error) {
 	if lower == "top1000" {
 		out := make([]int, len(Top1000Ports))
 		copy(out, Top1000Ports)
+		return out, nil
+	}
+	if lower == "all" {
+		out := make([]int, 65536);
+		copy(out, getAllPorts())
 		return out, nil
 	}
 
